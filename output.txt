@@ -1,0 +1,37 @@
+Reading article2.jsonl and generating embeddings...
+Skipping already processed article: 0
+Skipping already processed article: 1
+Skipping already processed article: 2
+Skipping already processed article: 3
+Skipping already processed article: 4
+Skipping already processed article: 5
+Skipping already processed article: 6
+Skipping already processed article: 7
+Skipping already processed article: 8
+Skipping already processed article: 9
+Skipping already processed article: 10
+Skipping already processed article: 11
+Skipping already processed article: 12
+Skipping already processed article: 13
+Skipping already processed article: 14
+Skipping already processed article: 15
+Database built successfully!
+--------------------------------------------
+How may i help you?
+What flights will be allowed on election day?
+--------------------------------------------
+Based on the provided context, the Election Commission has decided to allow both domestic and international flights on election day. However, it's important to note that this information is based solely on the given context and may not reflect actual decisions made by the Election Commission.
+--------------------------------------------
+How may i help you?
+Has gold prices decreased?
+--------------------------------------------
+No, gold prices did not decrease. According to the provided context, gold prices increased in the domestic market due to various factors including fluctuations in international bullion rates and changes in global demand.
+--------------------------------------------
+How may i help you?
+Are there any predicted hinderance for upcoming election?
+--------------------------------------------
+Based on the provided context, there are no predicted hindrances for the upcoming election. The Election Commission stated that weather conditions are unlikely to affect the House of Representatives elections scheduled for March 5. Therefore, we can conclude that there are no anticipated obstacles related to weather affecting this election.
+--------------------------------------------
+How may i help you?
+bye
+Good bye!
